@@ -1,14 +1,17 @@
 <div align="center">
 
-<img src="logo.png" alt="LanTel Logo" width="240">
+<img src="logo.png" alt="LanTel Logo" width="180">
 
-# LanTel
+<h1>LanTel</h1>
 
-**Zakelijke IT- en telecomoplossingen**
+<p><strong>Zakelijke IT- en telecomoplossingen</strong></p>
 
-Welkom bij de officiële GitHub-organisatie van LanTel.
+<p>Welkom bij de officiële GitHub-organisatie van LanTel.</p>
 
-[Website](https://www.lantel.nl) · [Contact](mailto:ict@lantel.nl)
+<p>
+  <a href="https://www.lantel.nl">Website</a> ·
+  <a href="mailto:ict@lantel.nl">Contact</a>
+</p>
 
 </div>
 
@@ -34,7 +37,5 @@ Licentievoorwaarden kunnen per repository verschillen. Raadpleeg de betreffende 
 ---
 
 <div align="center">
-
-<sub>© LanTel. Alle rechten voorbehouden.</sub>
-
+  <sub>© LanTel. Alle rechten voorbehouden.</sub>
 </div>
